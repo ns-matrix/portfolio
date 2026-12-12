@@ -1,0 +1,21 @@
+name: Artwork gallery sync
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['assets/artwork/**', 'scripts/sync-artwork-gallery.py', '.github/workflows/artwork-gallery-sync.yml']
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python scripts/sync-artwork-gallery.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add data/artwork-gallery.json
+          git diff --cached --quiet || (git commit -m "Sync artwork catalogue" && git push)
