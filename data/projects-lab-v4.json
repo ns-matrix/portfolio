@@ -1,0 +1,222 @@
+[
+  {
+    "title": "CodeGuard AI",
+    "category": "ai",
+    "subtitle": "AI-assisted code validation & review",
+    "shortDescription": "A code review platform that combines deterministic validation with local LLM analysis, aiming to surface syntax errors, potential security issues, suggested fixes, and readable validation reports.",
+    "image": "assets/projects/codeguard-ai.webp",
+    "tags": [
+      "FastAPI",
+      "React",
+      "Ollama",
+      "PostgreSQL"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ns-matrix/codeguard-ai",
+        "label": "View repository ↗"
+      },
+      {
+        "url": "codeguard-ai.html",
+        "label": "Case study ↗"
+      }
+    ]
+  },
+  {
+    "title": "EcomIQ",
+    "category": "data",
+    "subtitle": "E-commerce sales & customer analytics",
+    "shortDescription": "A Streamlit analytics dashboard for order trends, product and regional demand, customer survey insights, model comparisons, and interactive order-status predictions.",
+    "image": "assets/projects/ecomiq.webp",
+    "tags": [
+      "Python",
+      "Streamlit",
+      "Scikit-learn",
+      "Pandas"
+    ],
+    "links": [
+      {
+        "url": "https://project-sdbcuwmjrbqrwhycqxthwv.streamlit.app/",
+        "label": "Open live demo ↗"
+      },
+      {
+        "url": "https://github.com/ns-matrix/Project",
+        "label": "Source ↗"
+      }
+    ]
+  },
+  {
+    "title": "Petal Rush",
+    "category": "web",
+    "subtitle": "Multi-vendor flower marketplace",
+    "shortDescription": "A role-based marketplace with dedicated buyer, seller, delivery-partner, and admin experiences, connected through Firebase services and real-time order workflows.",
+    "image": "assets/projects/petal-rush.webp",
+    "tags": [
+      "Vanilla JS",
+      "Firebase",
+      "Firestore",
+      "PWA"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ns-matrix/petal-rush",
+        "label": "View repository ↗"
+      }
+    ]
+  },
+  {
+    "title": "Rajput Bills v2",
+    "category": "tools",
+    "subtitle": "Tour & travel operations toolkit",
+    "shortDescription": "Three utilities in one application: tour-bill creation and printing, vehicle road-tax expiry/payment tracking, and weekly driver salary calculations.",
+    "image": "assets/projects/rajput-bills-v2.webp",
+    "tags": [
+      "React",
+      "Supabase",
+      "Vite",
+      "Business logic"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ns-matrix/Rajput-Bills-v2",
+        "label": "View repository ↗"
+      }
+    ]
+  },
+  {
+    "title": "WorkFlow Pay · RETAIL",
+    "category": "tools",
+    "subtitle": "Order, earnings & payments platform",
+    "shortDescription": "A mobile-first platform concept for assigning piece-rate work, verifying submitted quantities, calculating worker earnings, and tracking auditable payments.",
+    "image": "assets/projects/workflow-pay-retail.webp",
+    "tags": [
+      "HTML / CSS / JS",
+      "Supabase",
+      "PostgreSQL",
+      "RLS"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ns-matrix/RETAIL",
+        "label": "View repository ↗"
+      }
+    ]
+  },
+  {
+    "title": "SoundWave",
+    "category": "web",
+    "subtitle": "Responsive music streaming experience",
+    "shortDescription": "A Spotify-inspired web interface with playback controls, search, genre browsing, liked songs, library views, sign-in, and an admin song-management panel.",
+    "image": "assets/projects/soundwave.webp",
+    "tags": [
+      "HTML / CSS / JS",
+      "Firebase Auth",
+      "Firestore",
+      "PWA-ready"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ns-matrix/AMBIEANT-MUSIC",
+        "label": "View repository ↗"
+      }
+    ]
+  },
+  {
+    "title": "Cloud Storage Drive",
+    "category": "web",
+    "subtitle": "Browser-based storage project",
+    "shortDescription": "A web application project organized around entry, authentication, dashboard, and overview screens. Explore the repository for the current implementation and setup.",
+    "image": "assets/projects/cloud-storage-drive.webp",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "UI flows"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ns-matrix/Project-1-Cloud-Storage-Drive-",
+        "label": "View repository ↗"
+      }
+    ]
+  },
+  {
+    "title": "Axiom LinkedIn AI",
+    "category": "ai",
+    "subtitle": "Supervised browser workflow automation",
+    "shortDescription": "A Chrome Manifest V3 extension with a local Python bridge and Ollama planner. Record browser workflows as versioned skills, review a validated execution plan, approve consequential actions, and verify each step with visible execution history.",
+    "image": "assets/projects/axiom-linkedin-ai.webp",
+    "tags": [
+      "Chrome MV3",
+      "Python / FastAPI",
+      "Ollama",
+      "Workflow skills",
+      "Human approval"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ns-matrix/axiom-linkedin-ai",
+        "label": "View repository ↗"
+      }
+    ]
+  },
+  {
+    "title": "NX Matrix Teams AI",
+    "category": "ai",
+    "subtitle": "AI bot for Microsoft Teams-compatible chat",
+    "shortDescription": "A Windows-first Python bot that connects Teams-compatible chat to local Ollama or an OpenAI-compatible Chat Completions API, with setup scripts, configuration checks, connectivity tests, and an optional development tunnel.",
+    "image": "assets/projects/nxmatrix-teams-ai.webp",
+    "tags": [
+      "Python 3.12+",
+      "Teams SDK",
+      "Ollama",
+      "OpenAI-compatible API"
+    ],
+    "links": [
+      {
+        "url": "https://github.com/ns-matrix/nxmatrix-teams-ai",
+        "label": "View repository ↗"
+      },
+      {
+        "url": "https://github.com/ns-matrix/nxmatrix-teams-ai/blob/main/docs/index.html",
+        "label": "Project guide ↗"
+      }
+    ]
+  },
+  {
+    "title": "Rickshaw Rush — Real City Drive",
+    "category": "web",
+    "subtitle": "Browser-based auto-rickshaw driving simulation",
+    "shortDescription": "A playable map-first 3D driving simulation for Mumbai areas: MapLibre street tiles, a Three.js rickshaw, OSRM road routing, keyboard/touch driving, passenger missions, and fare/speed/distance HUD. It includes an offline map tile cache/download flow and a practice-mode fallback. A separate Mumbai waypoint JSON and Python/Ursina prototype are included; the browser missions do not yet load that JSON dataset.",
+    "image": "",
+    "tags": [
+      "Three.js",
+      "MapLibre GL JS",
+      "OpenStreetMap",
+      "OSRM",
+      "Python / Ursina"
+    ],
+    "links": [
+      {
+        "url": "https://rickshaw-rush-tau.vercel.app/real-map-navigation.html",
+        "label": "Play live demo ↗"
+      },
+      {
+        "url": "https://github.com/ns-matrix/rickshaw-rush",
+        "label": "View repository ↗"
+      },
+      {
+        "url": "https://github.com/ns-matrix/rickshaw-rush#readme",
+        "label": "README ↗"
+      },
+      {
+        "url": "https://github.com/ns-matrix/rickshaw-rush/blob/main/real-map-navigation.html",
+        "label": "Browser build source ↗"
+      },
+      {
+        "url": "https://github.com/ns-matrix/rickshaw-rush/blob/main/data/mumbai-route-areas.json",
+        "label": "Mumbai route data ↗"
+      }
+    ]
+  }
+]
