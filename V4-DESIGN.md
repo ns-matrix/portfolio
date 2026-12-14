@@ -1,2 +1,2 @@
-# Living Sketchbook V4
-Fresh 2D HTML/CSS/SVG interface. No WebGL or old style sheets on main pages. Original data and media retained. Artwork publishing uses existing Git workflow. Browser verification required.
+# V4 multi-page 2.5D sketchbook
+Independent pages, procedural SVG intro, damped layered parallax. Adapted from MengTo floorplan and scroll skills; no WebGL. Custom artwork, brush extraction, dedicated case study routes, gallery thumbnails and browser tests remain pending.
