@@ -1,1 +1,1 @@
-Upload transparent avatar-welcome.webp, avatar-coding.webp, avatar-thinking.webp, avatar-presenting.webp, avatar-walking.webp, avatar-sketching.webp, avatar-coffee.webp, avatar-goodbye.webp. Current site uses existing SVG until custom assets are integrated.
+Place the eight avatar-*.webp files from the supplied asset pack here. Keep original provenance marks. Missing files fall back to the existing SVG.

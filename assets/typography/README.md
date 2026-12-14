@@ -1,1 +1,1 @@
-Upload hero-title-master.png (black ink on pure white) and extracted hero-title-brush.webp.
+Place hero-title-brush.webp from the supplied asset pack here. The text heading remains accessible if artwork is missing.
